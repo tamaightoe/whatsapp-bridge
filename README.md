@@ -6,7 +6,7 @@ Message your own Claude Code session from WhatsApp. You text from your phone, yo
 
 1. In Claude Code:
    ```
-   /plugin marketplace add menachem-kurkus/whatsapp-bridge
+   /plugin marketplace add tamaightoe/whatsapp-bridge
    /plugin install whatsapp-bridge@whatsapp-bridge
    ```
 2. Tell Claude: **"Set up the WhatsApp bridge."** It uses the `whatsapp-bridge-setup` skill and walks you through everything.

@@ -33,7 +33,7 @@ Everything below matches what was actually built. Things not tested on the real 
 **On screen:** Claude Code terminal. Type the two commands slowly, so people can read them:
 
 ```
-/plugin marketplace add menachem-kurkus/whatsapp-bridge
+/plugin marketplace add tamaightoe/whatsapp-bridge
 /plugin install whatsapp-bridge@whatsapp-bridge
 ```
 
